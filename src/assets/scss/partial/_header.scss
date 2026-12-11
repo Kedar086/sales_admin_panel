@@ -1,0 +1,83 @@
+.avatar-online img {
+    max-width: 36px;
+}
+
+.avatar.avatar-online:after,
+.avatar.avatar-offline:after,
+.avatar.avatar-away:after,
+.avatar.avatar-busy:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 3px;
+    width: 8px;
+    height: 8px;
+    border-radius: 100%;
+    box-shadow: 0 0 0 2px #fff;
+}
+
+.avatar.avatar-online:after {
+    background-color: #56ca00;
+}
+
+.dropdown-toggle::after {
+    display: none;
+}
+
+.avatar {
+    position: relative;
+    width: 2.5rem;
+    height: 2.5rem;
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    width: 15rem;
+}
+
+.dropdown-item {
+    cursor: pointer;
+}
+
+// .main-header {
+//     z-index: 1;
+//     // z-index: 1067;
+
+// }
+
+.header-btn {
+    border: 1px solid lightgrey;
+    box-shadow: 1px 1px 4px lightgrey;
+}
+
+#TimeZoneModal select {
+    width: 75%;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    outline: none;
+    padding: 8px 5px;
+    margin-top: 15px;
+}
+
+.small-box>.small-box-footer {
+    z-index: 0;
+}
+
+.ant-picker-dropdown {
+    z-index: 1099999;
+}
+
+.dataTableContent .card-title {
+    font-size: 14px;
+}
+
+.partnerfilter {
+    font-size: 13px;
+    align-items: center;
+}
+
+.partner-head-block {
+    display: flex;
+    justify-content: space-between;
+    width: 32%;
+}

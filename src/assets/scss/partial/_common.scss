@@ -1,0 +1,147 @@
+.main-sidebar {
+    background: #323333;
+    z-index: 9;
+
+    .nav-link {
+        color: var(--white);
+        font-size: 13px;
+    }
+}
+
+.dashboard-content {
+    margin-left: 242px;
+}
+
+.dashboard-content {
+
+    button,
+    p {
+        font-size: 12px;
+    }
+}
+
+.dashboard-bg {
+    background-color: #f4f6f9;
+}
+
+.dataTableContent {
+    .card-body {
+        overflow-x: scroll;
+    }
+}
+
+.link-btn {
+    cursor: pointer;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.disabledPara {
+    margin-bottom: 0px;
+    margin-top: -10px;
+    font-size: 9px;
+    color: grey;
+}
+
+a :hover {
+    text-decoration: underline;
+}
+
+.filterSubject {
+    font-size: 11px;
+    font-weight: 500;
+    margin-bottom: .3em;
+    margin-left: 0.5em;
+}
+
+.filterBox {
+    display: inline-flex;
+    align-items: end;
+    float: inline-end;
+
+    .ant-form-item {
+        width: 220px !important;
+        margin-right: 15px;
+        margin-bottom: 0;
+    }
+
+    .rmsc .dropdown-heading {
+        height: 30px;
+        font-size: 12px;
+    }
+}
+
+:where(.css-dev-only-do-not-override-11xg00t).ant-table-wrapper .ant-table-cell,
+:where(.css-dev-only-do-not-override-11xg00t).ant-table-wrapper .ant-table-thead>tr>th,
+:where(.css-dev-only-do-not-override-11xg00t).ant-table-wrapper .ant-table-tbody>tr>th,
+:where(.css-dev-only-do-not-override-11xg00t).ant-table-wrapper .ant-table-tbody>tr>td,
+:where(.css-dev-only-do-not-override-11xg00t).ant-table-wrapper tfoot>tr>th,
+:where(.css-dev-only-do-not-override-11xg00t).ant-table-wrapper tfoot>tr>td {
+    padding: 13px 13px !important;
+    border: .3px solid #e5eaec7a;
+    white-space: nowrap;
+
+}
+
+/* light gray “zebra” stripes */
+tbody tr:nth-child(odd) {
+    background-color: #f8f9fa;
+}
+
+/* a slightly darker hover state */
+tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+/* optional: smoother transition when you hover */
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.ant-table-wrapper .ant-table-thead>tr>th {
+    background: #dedede;
+}
+
+.survey-feedback-tabs>.ant-tabs-nav {
+    margin-left: 280px;
+    transition: margin-left 0.3s ease-in-out;
+}
+
+.movies-logs-final {
+    // margin-left: 280px;
+    transition: margin-left 0.3s ease-in-out;
+}
+
+.movies-logs-final {
+
+    button,
+    p {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 992px) {
+    .sidebar-collapse .movies-logs-final {
+        margin-left: 6.8rem;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .movies-logs-final {
+        margin-left: 0;
+    }
+}
+
+@media (min-width: 992px) {
+    .sidebar-collapse .survey-feedback-tabs>.ant-tabs-nav {
+        margin-left: 6.8rem;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .survey-feedback-tabs>.ant-tabs-nav {
+        margin-left: 0;
+    }
+}

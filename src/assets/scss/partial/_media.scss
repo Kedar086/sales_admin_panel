@@ -1,0 +1,21 @@
+@media screen and (max-width:400px)
+{
+    .dashboard-content {
+        margin-left: 0px !important; 
+    }
+    .ant-table-content{
+        overflow-x: scroll;
+    }
+}
+@media only screen and (min-width:400px) and (max-width:800px){
+    .ant-table-content{
+        overflow-x: scroll;
+    }
+    .dashboard-content{
+        margin-left: 0px;
+    }   
+    .picker-container {
+        width: 70%;
+        left: 15%;
+    }
+}

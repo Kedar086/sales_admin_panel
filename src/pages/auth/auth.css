@@ -1,0 +1,9 @@
+/* .ant-tabs-nav-list {
+    margin: 0 30%;
+} */
+
+.login-page .card-header,
+.register-page .card-header {
+    background-color: var(--blue);
+    color: #fff;
+}

@@ -1,0 +1,46 @@
+  
+  .otp-conatiner {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: left;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  
+  .otp-subtext {
+    font-size: 0.775rem;
+  }
+  
+  .otp-inputs {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    padding: 20px 0;
+  }
+  
+  .otp-input {
+    font-size: 2.25rem;
+    text-align: center;
+    height: 50px;
+    width: 50px;
+    border-radius: 8px;
+  }
+  
+  .submit-btn {
+    background-color: #009ef7;
+    border: none;
+    color: #fff;
+    padding: calc(0.825rem + 1px) calc(1.75rem + 1px);
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 0.625rem;
+  }
+  
+  .otp-resend {
+    color: #a1a5b7;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-align: center;
+  }
